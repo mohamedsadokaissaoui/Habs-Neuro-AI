@@ -46,7 +46,7 @@ conductance, respiration, gaze and pupil size, plus trial labels.
 | `/data` | The whole dataset, mounted read-only on the GPU. Nothing to download. |
 
 Access is per person. Open the dataset page with a Hugging Face account, accept
-the terms, and HABS approves your request — so ask early, not the night before.
+the term, and HABS approves your request — so ask early, not the night before.
 
 ```bash
 pip install huggingface_hub && hf auth login
